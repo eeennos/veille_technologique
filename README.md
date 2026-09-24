@@ -33,13 +33,13 @@ C’est un outil précieux pour une veille technologique visuelle et actualisée
 <br>
 # Sur quoi vas porter ma Veille Technologique ?
 
-### Ma veille sera porter sur l'Ordinateur Quantique
+### Ma veille sera porter sur la connectivité haute densité dans le sport
 
 #### Mais pourquoi ce choix de veille ?
-Raison Professionnel : J’ai choisi de faire une veille sur l’ordinateur quantique car c’est une technologie émergente qui pourrait transformer de nombreux domaines, comme la cybersécurité, l’intelligence artificielle ou la recherche scientifique. Suivre son évolution permet de mieux comprendre ses possibilités, ses limites actuelles et son impact futur sur l’informatique.
+Raison Professionnel : J’ai choisi de réaliser ma veille sur la connectivité haute densité et les réseaux privés dans le domaine sportif, car c’est un secteur en pleine mutation technologique. Le déploiement de technologies comme la 5G privée, le Wi-Fi 7 et le Edge Computing répond à des défis majeurs d'infrastructures informatiques : gérer un trafic massif de données sans latence, sécuriser des flux critiques et maintenir une haute disponibilité en environnement extrême. Suivre ces avancées me permet de mieux comprendre les architectures réseaux de nouvelle génération et leur intégration sur le terrain. 
 <br>
 <br> 
-Raison Personnel : 
+Raison Personnel : Passionné par le sport et les technologies réseau, je trouve fascinant de voir comment l'informatique transforme l'expérience sportive sur le terrain. Observer l'envers du décor technique — des caméras embarquées en direct aux communications de crise dans les stades — me permet d'allier un centre d'intérêt personnel aux exigences de ma formation en SISR.
 <br>
 Mes Articles :
 <br>
@@ -47,72 +47,15 @@ Mes Articles :
 1
 <br>
 <br>
-Publié le 26 Décembre 2025, Université du Colorado à Boulder.
+Publié le 19 Février 2026, Orange Hello Future.
 <br>
 <br>
-Implémentation sur mon portfolio le 3 Janvier 2026
+Implémentation sur mon portfolio le 24 Aout 2026
 <br>
 <br>
-Titre : Une puce miniature pour accélérer l’avenir de l’informatique quantique.
+Titre : Une bulle de connectivité 5G au Skicross de Val Thorens dans le cadre du projet ME/CT.
 <br>
 <br>
-Résumé : Une équipe de chercheurs de l’Université du Colorado a développé une nouvelle puce miniature qui pourrait transformer l’informatique quantique. Ce dispositif, extrêmement petit et fabriqué avec les mêmes procédés que les semi-conducteurs classiques, contrôle très précisément les fréquences des lasers nécessaires au fonctionnement des futurs ordinateurs quantiques tout en consommant beaucoup moins d’énergie. Grâce à sa capacité à être produit en série, il pourrait rendre possible la construction de systèmes quantiques bien plus grands et performants que ceux d’aujourd’hui.
+Résumé : À l'occasion de la Coupe du monde de Skicross à Val Thorens, Orange a déployé une « bulle » de 5G privée autonome et nomade afin d'assurer la retransmission vidéo HD en direct dans des conditions environnementales extrêmes. Grâce à l'utilisation d'un cœur mobile 5G Standalone (5G SA) embarqué sur mini-PC, de la bande de fréquence dédiée n77 et de cartes SIM privées, les équipes techniques ont garanti le transport des flux vidéo 360° des caméras embarquées avec une latence ultra-faible (~100 ms) et sans risque de saturation des réseaux publics.
 <br>
 <br>
-2
-<br>
-<br>
-Publié le 15 Janvier 2026, Adam Zewe | Actualités MIT.
-<br>
-Implémentation sur mon portfolio le 21 Janvier 2026
-<br>
-<br>
-Titre : Refroidir les qubits plus vite pour aller plus loin.
-<br>
-<br>
-Résumer : Une équipe du MIT a mis au point une méthode de refroidissement ultra-rapide pour les ordinateurs quantiques à ions piégés sur puce. Grâce à une puce photonique dotée d’antennes nanométriques, les chercheurs parviennent à diriger des faisceaux laser croisés permettant de refroidir les ions en quelques microsecondes. Cette avancée réduit les erreurs quantiques, facilite la miniaturisation des systèmes et ouvre la voie à des architectures plus grandes, plus fiables et compatibles avec les procédés industriels classiques.
-<br>
-<br>
-3
-<br>
-<br>
-Publié le 20 Février 2026, Université de Copenhague.
-<br>
-<br>
-Implémentation sur mon portfolio le 27 Février 2026
-<br>
-<br>
-Titre : Une percée informatique quantique suit en temps réel les fluctuations des qubits.
-<br>
-<br>
-Résumer : Les qubits, le coeur des ordinateurs quantiques, peuvent modifier leurs performances en fractions de seconde — mais jusqu’à présent, les scientifiques ne pouvaient pas envisager que cela se produirait. Les chercheurs du NBI ont mis en place un système de surveillance en temps réel qui suit ces fluctuations rapides environ 100 fois plus rapidement que les méthodes précédentes. Grâce à un matériel de contrôle rapide basé sur FPGA, ils peuvent identifier instantanément quand un qubit passe de « bon » à « mauvais ». Cette découverte ouvre une nouvelle voie vers la stabilisation et la mise à l’échelle des futurs processeurs quantiques.
-<br>
-<br>
-4
-<br>
-<br>
-Publié le 11 Mars 2026, Adam Zewe | Actualités MIT.
-<br>
-<br>
-Implémentation sur mon portfolio le 20 Mars 2026
-<br>
-<br>
-Titre : Un nouveau dispositif photonique projette efficacement de la lumière dans l'espace libre.
-<br>
-<br>
-Résumer : Des chercheurs du MIT, MITRE et Sandia National Laboratories ont mis au point une puce photonique capable de projeter des milliers de faisceaux laser hors du chip de manière précise. Grâce à des microstructures en forme de "tremplins de ski", la lumière peut désormais être émise simultanément vers l'extérieur, ce qui était jusqu'ici très difficile. Cette avancée ouvre la voie à des applications concrètes comme les systèmes LiDAR, l'impression 3D laser et surtout les ordinateurs quantiques à grande échelle
-<br>
-<br>
-5
-<br>
-<br>
-Publié le 5 Avril 2026, QASM Editorial
-<br>
-<br>
-Implémentation sur mon portfolio le 23 Avril 2026
-<br>
-<br>
-Titre : L’informatique quantique progresse grâce à de nouvelles puces photoniques et de meilleurs systèmes de contrôle
-<br>
-<br>
-Résumer : Plusieurs équipes de recherche ont présenté des avancées importantes pour l’ordinateur quantique. Une nouvelle puce miniature pourrait accélérer le développement de machines quantiques plus puissantes, tandis qu’un dispositif photonique améliore la projection de la lumière dans l’espace libre. En parallèle, des chercheurs travaillent aussi sur le refroidissement plus rapide des qubits et sur un système de surveillance en temps réel pour mieux stabiliser leurs performances. Ces innovations montrent que l’informatique quantique avance à la fois sur le matériel, la précision et la fiabilité
