@@ -59,3 +59,34 @@ Titre : Une bulle de connectivité 5G au Skicross de Val Thorens dans le cadre d
 Résumé : À l'occasion de la Coupe du monde de Skicross à Val Thorens, Orange a déployé une « bulle » de 5G privée autonome et nomade afin d'assurer la retransmission vidéo HD en direct dans des conditions environnementales extrêmes. Grâce à l'utilisation d'un cœur mobile 5G Standalone (5G SA) embarqué sur mini-PC, de la bande de fréquence dédiée n77 et de cartes SIM privées, les équipes techniques ont garanti le transport des flux vidéo 360° des caméras embarquées avec une latence ultra-faible (~100 ms) et sans risque de saturation des réseaux publics.
 <br>
 <br>
+
+<br>
+<br>
+2
+<br>
+<br>
+Publié le 11 mars 2026, Verizon (page de cas client).
+<br>
+<br>
+Implémentation sur mon portfolio le 10 décembre 2026.
+<br>
+<br>
+Titre : Inside the NHL's first-of-its-kind partnership with Verizon to power the future of professional sports.
+<br>
+<br>
+Résumé : La NHL a déployé avec Verizon un réseau sans fil privé dans les 25 arénas américaines, avec sept venues canadiennes à suivre. Le réseau 5G/LTE dédié est séparé du Wi-Fi des spectateurs, pour une latence plus faible et une meilleure sécurité. Il sert au suivi des joueurs, aux caméras de but et à la diffusion vidéo. Page de cas client de Verizon, donc à lire comme un point de vue commercial.
+<br>
+<br>
+3
+<br>
+<br>
+Publié le 6 janvier 2026, Le Monde Informatique.
+<br>
+<br>
+Implémentation sur mon portfolio le 10 décembre 2026.
+<br>
+<br>
+Titre : Le Wi-Fi 8 privilégie la fiabilité plutôt que la vitesse.
+<br>
+<br>
+Résumé : Le Wi-Fi 8 (802.11bn) vise à améliorer la fiabilité et à réduire la latence dans les environnements denses et sujets aux interférences, plutôt qu'à augmenter le débit maximal. Son débit théorique reste le même que celui du Wi-Fi 7, et les premiers produits pourraient arriver à l'été 2026, avant une validation de la norme prévue en septembre 2028.
